@@ -1,2 +1,3 @@
 print("This was added in branch")
-print("This is branch feature1")
+print("First modification in feature1")
+print("Second modification in feature1")
